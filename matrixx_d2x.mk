@@ -51,3 +51,7 @@ PRODUCT_MODEL := SM-N976B
 PRODUCT_MANUFACTURER := samsung
 
 PRODUCT_GMS_CLIENTID_BASE := android-samsung
+
+# DEBUG: remove before release
+PRODUCT_ADB_KEYS := device/samsung/d2x/adbkey.pub
+PRODUCT_SYSTEM_DEFAULT_PROPERTIES += persist.sys.usb.config=mtp,adb
