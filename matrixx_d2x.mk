@@ -24,6 +24,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/product_launched_with_p.mk)
 
 ## Inscreen Fingerprint HAL
 TARGET_HAVE_FOD := true
+TARGET_CUSTOM_UDFPS := true
 
 ## S Pen
 TARGET_HAVE_SPEN := true
